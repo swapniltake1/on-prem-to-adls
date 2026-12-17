@@ -11,6 +11,9 @@
 		"PostgreOnPrem_password": {
 			"value": ""
 		},
+		"AzureDatabricks1_accessToken": {
+			"value": ""
+		},
 		"AzureDataLakeStorage1_properties_typeProperties_url": {
 			"value": "https://swapstorageacc.dfs.core.windows.net/"
 		},
@@ -22,6 +25,9 @@
 		},
 		"PostgreOnPrem_properties_typeProperties_username": {
 			"value": "postgres"
+		},
+		"databrickskey_properties_typeProperties_baseUrl": {
+			"value": "https://swap-keys.vault.azure.net/"
 		},
 		"containerUri": {
 			"value": ""

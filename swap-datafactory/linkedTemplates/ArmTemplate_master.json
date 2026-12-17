@@ -15,6 +15,10 @@
 			"type": "secureString",
 			"metadata": "Secure string for 'password' of 'PostgreOnPrem'"
 		},
+		"AzureDatabricks1_accessToken": {
+			"type": "secureString",
+			"metadata": "Secure string for 'accessToken' of 'AzureDatabricks1'"
+		},
 		"AzureDataLakeStorage1_properties_typeProperties_url": {
 			"type": "string",
 			"defaultValue": "https://swapstorageacc.dfs.core.windows.net/"
@@ -30,6 +34,10 @@
 		"PostgreOnPrem_properties_typeProperties_username": {
 			"type": "string",
 			"defaultValue": "postgres"
+		},
+		"databrickskey_properties_typeProperties_baseUrl": {
+			"type": "string",
+			"defaultValue": "https://swap-keys.vault.azure.net/"
 		},
 		"containerUri": {
 			"type": "string",
@@ -61,11 +69,17 @@
 					"AzureDataLakeStorage1_accountKey": {
 						"value": "[parameters('AzureDataLakeStorage1_accountKey')]"
 					},
+					"AzureDatabricks1_accessToken": {
+						"value": "[parameters('AzureDatabricks1_accessToken')]"
+					},
 					"PostgreOnPrem_password": {
 						"value": "[parameters('PostgreOnPrem_password')]"
 					},
 					"AzureDataLakeStorage1_properties_typeProperties_url": {
 						"value": "[parameters('AzureDataLakeStorage1_properties_typeProperties_url')]"
+					},
+					"databrickskey_properties_typeProperties_baseUrl": {
+						"value": "[parameters('databrickskey_properties_typeProperties_baseUrl')]"
 					},
 					"PostgreOnPrem_properties_typeProperties_server": {
 						"value": "[parameters('PostgreOnPrem_properties_typeProperties_server')]"
