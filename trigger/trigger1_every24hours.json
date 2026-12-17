@@ -1,0 +1,25 @@
+{
+	"name": "trigger1_every24hours",
+	"properties": {
+		"annotations": [],
+		"runtimeState": "Started",
+		"pipelines": [
+			{
+				"pipelineReference": {
+					"referenceName": "Pipeline1",
+					"type": "PipelineReference"
+				}
+			}
+		],
+		"type": "ScheduleTrigger",
+		"typeProperties": {
+			"recurrence": {
+				"frequency": "Hour",
+				"interval": 12,
+				"startTime": "2026-12-17T18:10:00",
+				"endTime": "2026-12-26T18:10:00",
+				"timeZone": "India Standard Time"
+			}
+		}
+	}
+}
