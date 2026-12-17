@@ -1,0 +1,33 @@
+{
+	"$schema": "https://schema.management.azure.com/schemas/2015-01-01/deploymentParameters.json#",
+	"contentVersion": "1.0.0.0",
+	"parameters": {
+		"factoryName": {
+			"value": "swap-datafactory"
+		},
+		"AzureDataLakeStorage1_accountKey": {
+			"value": ""
+		},
+		"PostgreOnPrem_password": {
+			"value": ""
+		},
+		"AzureDataLakeStorage1_properties_typeProperties_url": {
+			"value": "https://swapstorageacc.dfs.core.windows.net/"
+		},
+		"PostgreOnPrem_properties_typeProperties_server": {
+			"value": "localhost"
+		},
+		"PostgreOnPrem_properties_typeProperties_database": {
+			"value": "postgres"
+		},
+		"PostgreOnPrem_properties_typeProperties_username": {
+			"value": "postgres"
+		},
+		"containerUri": {
+			"value": ""
+		},
+		"containerSasToken": {
+			"value": ""
+		}
+	}
+}
