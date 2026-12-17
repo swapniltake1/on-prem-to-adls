@@ -6,7 +6,15 @@
 		"type": "AzureDatabricks",
 		"typeProperties": {
 			"domain": "https://adb-7405613292277797.17.azuredatabricks.net",
-			"encryptedCredential": "ew0KICAiVmVyc2lvbiI6ICIyMDE3LTExLTMwIiwNCiAgIlByb3RlY3Rpb25Nb2RlIjogIktleSIsDQogICJTZWNyZXRDb250ZW50VHlwZSI6ICJQbGFpbnRleHQiLA0KICAiQ3JlZGVudGlhbElkIjogIkRBVEFGQUNUT1JZQEVFNTY0Qzc4LTlBNzctNDU3Qi05OTQxLTU5RTU0RTA4Mzc5Ql84M2RlMDJmMC05OGJlLTRkZTAtYTkzNy1kYzA0NDAyMWU5ZGUiDQp9"
+			"newClusterNodeType": "Standard_DS3_v2",
+			"newClusterNumOfWorker": "5:50",
+			"newClusterSparkEnvVars": {
+				"PYSPARK_PYTHON": "/databricks/python3/bin/python3"
+			},
+			"newClusterVersion": "13.3.x-scala2.12",
+			"clusterOption": "Autoscaling",
+			"newClusterInitScripts": [],
+			"encryptedCredential": "ew0KICAiVmVyc2lvbiI6ICIyMDE3LTExLTMwIiwNCiAgIlByb3RlY3Rpb25Nb2RlIjogIktleSIsDQogICJTZWNyZXRDb250ZW50VHlwZSI6ICJQbGFpbnRleHQiLA0KICAiQ3JlZGVudGlhbElkIjogIkRBVEFGQUNUT1JZQEVFNTY0Qzc4LTlBNzctNDU3Qi05OTQxLTU5RTU0RTA4Mzc5Ql8yZTdlYWVlNi0xODJjLTRhMTQtOWJlNy1mOGFiYWZhNTQ1YzAiDQp9"
 		}
 	}
 }
