@@ -106,12 +106,7 @@
 									"storeSettings": {
 										"type": "AzureBlobFSWriteSettings",
 										"maxConcurrentConnections": 5,
-										"copyBehavior": "FlattenHierarchy",
-										"metadata": [
-											{
-												"value": ""
-											}
-										]
+										"copyBehavior": "FlattenHierarchy"
 									},
 									"formatSettings": {
 										"type": "ParquetWriteSettings"
