@@ -96,7 +96,7 @@
 								"source": {
 									"type": "PostgreSqlV2Source",
 									"query": {
-										"value": "@concat('SELECT COALESCE(MAX(', item().watermark_column, '), ''', item().last_watermark_value, ''') AS new_watermark FROM public.', item().table_name)",
+										"value": "@concat('SELECT * FROM public.', item().table_name, ' WHERE ', item().watermark_column, ' > ''', item().last_watermark_value, ''' AND ', item().watermark_column, ' <= ''', activity('Lookup_New_Max').output.firstRow.new_watermark, '''')",
 										"type": "Expression"
 									},
 									"queryTimeout": "02:00:00"
