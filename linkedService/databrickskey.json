@@ -1,0 +1,10 @@
+{
+	"name": "databrickskey",
+	"properties": {
+		"annotations": [],
+		"type": "AzureKeyVault",
+		"typeProperties": {
+			"baseUrl": "https://swap-keys.vault.azure.net/"
+		}
+	}
+}
