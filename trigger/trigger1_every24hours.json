@@ -6,7 +6,7 @@
 		"pipelines": [
 			{
 				"pipelineReference": {
-					"referenceName": "Pipeline1",
+					"referenceName": "LoadOnPrem_to_ADLS",
 					"type": "PipelineReference"
 				}
 			}

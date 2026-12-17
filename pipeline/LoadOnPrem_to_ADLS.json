@@ -1,5 +1,5 @@
 {
-	"name": "Pipeline1",
+	"name": "LoadOnPrem_to_ADLS",
 	"properties": {
 		"activities": [
 			{
