@@ -11,9 +11,9 @@
 			"port": 5432,
 			"database": "postgres",
 			"username": "postgres",
-			"sslMode": 2,
+			"sslMode": 0,
 			"authenticationType": "Basic",
-			"encryptedCredential": "eyJDcmVkZW50aWFsSWQiOiIxMTk2MzU0Zi1jNGE3LTQ0MzItYmRkMS0xYjdlMDMyZmMwMzgiLCJWZXJzaW9uIjoiMi4wIiwiQ2xhc3NUeXBlIjoiTWljcm9zb2Z0LkRhdGFQcm94eS5Db3JlLkludGVyU2VydmljZURhdGFDb250cmFjdC5DcmVkZW50aWFsU1UwNkNZMTQifQ=="
+			"encryptedCredential": "eyJDcmVkZW50aWFsSWQiOiJjYTc5N2JkNC0zNTNmLTQxOWYtOGZhNy00OWM4OTIxY2FlYTIiLCJWZXJzaW9uIjoiMi4wIiwiQ2xhc3NUeXBlIjoiTWljcm9zb2Z0LkRhdGFQcm94eS5Db3JlLkludGVyU2VydmljZURhdGFDb250cmFjdC5DcmVkZW50aWFsU1UwNkNZMTQifQ=="
 		},
 		"connectVia": {
 			"referenceName": "LocalPostgresIR",
