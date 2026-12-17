@@ -5,15 +5,17 @@
 			"referenceName": "AzureDataLakeStorage1",
 			"type": "LinkedServiceReference"
 		},
+		"parameters": {
+			"TableName": {
+				"type": "string"
+			}
+		},
 		"annotations": [],
 		"type": "Parquet",
 		"typeProperties": {
 			"location": {
 				"type": "AzureBlobFSLocation",
-				"folderPath": {
-					"value": "@item().table_name",
-					"type": "Expression"
-				},
+				"folderPath": "@dataset().TableName",
 				"fileSystem": "bronze"
 			},
 			"compressionCodec": "snappy"
