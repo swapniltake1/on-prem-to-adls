@@ -106,7 +106,12 @@
 									"storeSettings": {
 										"type": "AzureBlobFSWriteSettings",
 										"maxConcurrentConnections": 5,
-										"copyBehavior": "FlattenHierarchy"
+										"copyBehavior": "FlattenHierarchy",
+										"metadata": [
+											{
+												"value": ""
+											}
+										]
 									},
 									"formatSettings": {
 										"type": "ParquetWriteSettings"
@@ -131,7 +136,10 @@
 							"outputs": [
 								{
 									"referenceName": "Parquet1",
-									"type": "DatasetReference"
+									"type": "DatasetReference",
+									"parameters": {
+										"TableName": "@item().table_name"
+									}
 								}
 							]
 						},
