@@ -242,7 +242,7 @@
 										"source": {
 											"type": "PostgreSqlV2Source",
 											"query": {
-												"value": "@concat('SELECT COALESCE(MAX(', item().watermark_column, '), ''', item().last_watermark_value, ''') AS new_watermark FROM public.', item().table_name)",
+												"value": "@concat('SELECT * FROM public.', item().table_name, ' WHERE ', item().watermark_column, ' > ''', item().last_watermark_value, ''' AND ', item().watermark_column, ' <= ''', activity('Lookup_New_Max').output.firstRow.new_watermark, '''')",
 												"type": "Expression"
 											},
 											"queryTimeout": "02:00:00"
@@ -282,6 +282,42 @@
 											"parameters": {}
 										}
 									]
+								},
+								{
+									"name": "Lookup_Update_Watermark",
+									"type": "Lookup",
+									"dependsOn": [
+										{
+											"activity": "Copy data1",
+											"dependencyConditions": [
+												"Succeeded"
+											]
+										}
+									],
+									"policy": {
+										"timeout": "0.12:00:00",
+										"retry": 2,
+										"retryIntervalInSeconds": 30,
+										"secureOutput": false,
+										"secureInput": false
+									},
+									"userProperties": [],
+									"typeProperties": {
+										"source": {
+											"type": "PostgreSqlV2Source",
+											"query": {
+												"value": "@concat('WITH updated AS (UPDATE public.pipeline_watermark SET last_watermark_value = ''', replace(string(activity('Lookup_New_Max').output.firstRow.new_watermark), '''', ''''''), ''' WHERE table_name = ''', replace(string(item().table_name), '''', ''''''), ''' RETURNING table_name) SELECT COUNT(*) AS updated_rows, 1 / CASE WHEN COUNT(*) > 0 THEN 1 ELSE 0 END AS validation FROM updated')",
+												"type": "Expression"
+											},
+											"queryTimeout": "02:00:00"
+										},
+										"dataset": {
+											"referenceName": "PostgreSqlTable1",
+											"type": "DatasetReference",
+											"parameters": {}
+										},
+										"firstRowOnly": true
+									}
 								}
 							]
 						}
