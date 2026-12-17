@@ -2,7 +2,9 @@
 	"name": "PostgreOnPrem",
 	"type": "Microsoft.DataFactory/factories/linkedservices",
 	"properties": {
-		"annotations": [],
+		"annotations": [
+			"PostgreSqlV2"
+		],
 		"type": "PostgreSqlV2",
 		"typeProperties": {
 			"server": "localhost",
