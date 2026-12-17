@@ -1,0 +1,12 @@
+{
+	"name": "AzureDatabricks1",
+	"properties": {
+		"annotations": [],
+		"type": "AzureDatabricks",
+		"typeProperties": {
+			"domain": "https://adb-7405613292277797.17.azuredatabricks.net",
+			"authentication": "MSI",
+			"workspaceResourceId": "/subscriptions/1d46cd0b-b1d8-407a-b0f4-93da55327a54/resourceGroups/swap-resources/providers/Microsoft.Databricks/workspaces/swap-databricks"
+		}
+	}
+}
